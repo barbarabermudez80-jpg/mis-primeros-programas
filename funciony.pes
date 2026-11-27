@@ -1,0 +1,8 @@
+def calcular_sueldo(horas, precio):
+    sueldo = horas * precio * 4
+    return sueldo
+
+horas = int(input("¿Cuántas horas trabajás por semana? "))
+precio = int(input("¿Cuánto querés ganar por hora? "))
+resultado = calcular_sueldo(horas, precio)
+print("Vas a ganar", resultado, "pesos por mes, Genesis")
